@@ -1,0 +1,17 @@
+# Core Agent Framework
+langchain>=0.1.0
+langgraph>=0.0.15
+langchain-openai>=0.0.2
+langchain-community>=0.0.10
+
+# Voice Processing (STT & TTS)
+SpeechRecognition>=3.10.0
+gTTS>=2.5.1
+pygame>=2.5.2
+PyAudio>=0.2.14
+
+# Utilities
+python-dotenv>=1.0.0
+typing-extensions>=4.9.0
+
+pip install langchain-groq langgraph SpeechRecognition gTTS pygame python-dotenv
